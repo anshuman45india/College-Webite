@@ -64,15 +64,7 @@ cd avviare-educational-hub
 
 ---
 
-## 📸 Homepage Preview
 
-Add a screenshot of the homepage here.
-
-Example:
-
-![Homepage Screenshot](screenshot.png)
-
----
 
 ## 🔮 Future Improvements
 
